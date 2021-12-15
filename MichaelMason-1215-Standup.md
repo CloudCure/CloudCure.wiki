@@ -1,0 +1,4 @@
+- Anddy, Ayogh - finishing up the assessment component
+- Brian, Adam - Working on services
+- Oisin, Danny - Working on controllers/services
+- Michael - assisting as needed
